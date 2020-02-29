@@ -1,1 +1,1 @@
-Welcome to the kai wiki!
+SOMA 재학생 멘토링 자료들 입니다.
